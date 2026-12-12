@@ -35,3 +35,8 @@ uploads/*
 # Logs
 *.log
 .env
+*.zip
+instance/database.db
+uploads/
+__pycache__/
+.env
